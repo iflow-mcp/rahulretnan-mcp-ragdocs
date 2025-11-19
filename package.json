@@ -5,7 +5,7 @@
   "private": false,
   "type": "module",
   "bin": {
-    "@rahulretnan/mcp-ragdocs": "./build/index.js"
+    "@iflow-mcp/mcp-ragdocs": "./build/index.js"
   },
   "files": [
     "build",
